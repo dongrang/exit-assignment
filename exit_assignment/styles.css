@@ -1,0 +1,61 @@
+body {
+    font-family: serif;
+    background-color:bisque;
+    padding: 0 1rem;
+    max-width: 600px;
+}
+
+header h1 {
+    color:dimgray;
+}
+
+form {
+    display: grid;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+form label {
+    font-weight: bold;
+}
+
+input,button{
+    padding:0.5rem;
+    font-size: 1rem;
+}
+
+button {
+    background: cadetblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+button:hover {
+    color:aqua;
+}
+
+#error {
+    color:red;
+}
+
+#search {
+    width:100%;
+    margin-bottom: 1rem;
+}
+
+#list {
+    list-style: none;
+    padding: 0;
+}
+
+#list li{
+    padding: 0.6rem;
+    border-bottom: 1px solid;
+}
+
+.eaten {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
